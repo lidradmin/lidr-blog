@@ -2,9 +2,12 @@
 title: "CompanyCam Alternative: CompanyCam Pricing vs Lidr"
 description: Looking for a CompanyCam alternative? CompanyCam costs $79 a month for one user. Lidr Pro is $7.99. Here's the pricing, side by side, plus a free option.
 date: 2026-12-02
+updated: 2026-12-02
 tags:
   - site-photos
   - reporting
+cover: /images/blog/companycam-alternative/lidr-vs-companycam-1-user.jpg
+coverAlt: "Lidr and CompanyCam app icons side by side: Lidr $7.99 a month vs CompanyCam $79 a month for 1 user"
 draft: false
 ---
 Looking for a CompanyCam alternative? CompanyCam pricing starts at $79 a month for one user. Lidr, a jobsite photo app with date, time and GPS stamped photos and PDF reports, is $7.99 a month on its Pro plan. Below, we compare the pricing and core features of both apps. All prices are in US dollars, billed monthly.
