@@ -2,10 +2,12 @@
 title: "Part L Photographic Evidence: Checklist and Worked Example"
 description: "Part L photographic evidence made simple: a shot list by build stage, a worked example for one plot, and how to label photos for the BREL report."
 date: 2026-11-25
-updated: 2026-11-25
+updated: 2026-12-02
 tags:
   - site-photos
   - reporting
+cover: /images/blog/part-l-photographic-evidence/part-l-photographic-evidence-cover.jpg
+coverAlt: "Lidr app icon over a cavity wall with insulation boards, titled Part L photographic evidence: shot list by build stage"
 draft: false
 ---
 Part L photographic evidence is the set of photos that Approved Document L says should be taken for each new home in England, to show the insulation, airtightness and heating details were built as designed before anyone covers them up. The guidance asks for one photo of each listed detail, on every plot, with geolocation on so each image carries its location, date and time. The energy assessor reviews them before signing the as-built BREL report, and they're made available to building control too.
