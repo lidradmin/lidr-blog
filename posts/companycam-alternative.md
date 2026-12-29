@@ -1,8 +1,8 @@
 ---
-title: "CompanyCam Alternative: CompanyCam Pricing vs Lidr"
-description: Looking for a CompanyCam alternative? CompanyCam costs $79 a month for one user. Lidr Pro is $7.99. Here's the pricing, side by side, plus a free option.
+title: CompanyCam Pricing by Team Size and a Lower-Cost Alternative
+description: CompanyCam pricing for 1, 2, 3, 5 and 10 people, monthly and annual, next to Lidr Pro at $7.99 a person. Plus what the extra money buys you.
 date: 2026-12-02
-updated: 2026-12-18
+updated: 2026-12-29
 tags:
   - site-photos
   - reporting
@@ -10,140 +10,113 @@ cover: /images/blog/companycam-alternative/lidr-vs-companycam-1-user.jpg
 coverAlt: "Lidr and CompanyCam app icons side by side: Lidr $7.99 a month vs CompanyCam $79 a month for 1 user"
 draft: false
 ---
-Looking for a CompanyCam alternative? CompanyCam pricing starts at $79 a month for one user. Lidr, a jobsite photo app with date, time and GPS stamped photos and PDF reports, is $7.99 a month on its Pro plan. Below, we compare the pricing and core features of both apps. All prices are in US dollars, billed monthly.
+CompanyCam pricing starts at $79 a month for one user and $149 a month for a team of three, billed monthly. Extra users are $34 a month each. Lidr, a jobsite photo app and CompanyCam alternative, is $7.99 a month per person on its Pro plan. Here's what each costs by team size.
 
-## What is Lidr?
+| People | CompanyCam, billed monthly | CompanyCam, billed annually | Lidr Pro, billed monthly |
+|---|---|---|---|
+| 1 | $79 (Core) | $63 a month | $7.99 |
+| 2 | $113 (Core) | $92 a month | $15.98 |
+| 3 | $149 (Crew) | $119 a month | $23.97 |
+| 5 | $217 (Crew) | $177 a month | $39.95 |
+| 10 | $387 (Crew) | $322 a month | $79.90 |
 
-Lidr is a construction photo app for contractors and trades, and an alternative to the CompanyCam app. Every photo taken in the app is stamped with the date, time and GPS location, and saved to a project instead of your phone's camera roll. You can mark up photos, add notes and tags, and send a PDF report from your phone. It works offline and syncs when you're back in signal. Lidr runs on iPhone and Android, with a web app for the office.
+Prices are in US dollars, checked on December 29, 2026. Each row uses the lowest-priced CompanyCam plan that fits that many people. Lidr is our app, so we've linked CompanyCam's own pages for you to check.
 
-Lidr has three plans for individuals: Free, Essential at $5.99 a month and Pro at $7.99 a month, priced per person. Teams can ask about a Business plan. See the [Lidr pricing page](https://lidr.io/pricing/?utm_source=blog&utm_medium=organic&utm_campaign=companycam-alternative) for what each plan includes.
+[See Lidr plans and start a 14-day free trial](https://lidr.io/pricing/). You don't need a credit card.
 
-## How much does CompanyCam cost?
+## How much does each CompanyCam plan cost?
 
-CompanyCam has four plans. These are the prices when you pay month to month.
+| Plan | Billed monthly | Billed annually | Users included |
+|---|---|---|---|
+| Core | $79 a month | $63 a month | 1, with a limit of 2 |
+| Crew | $149 a month | $119 a month | 3 |
+| Scale | $299 a month | $249 a month | 3 |
+| Enterprise | Custom quote | Custom quote | 50 or more |
 
-| CompanyCam plan | Cost per month | Users included |
-|---|---|---|
-| Core | $79 | 1, with a limit of 2 |
-| Crew | $149 | 3 |
-| Scale | $299 | 3 |
-| Enterprise | Custom quote | 50 or more |
+Extra users cost $34 a month each, or $29 if you pay annually. Core stops at two people, so a team of three has to start on Crew.
 
-Extra users on Core, Crew and Scale are $34 a month each. Paying annually is cheaper: Core drops to $63 a month, and extra users to $29. CompanyCam also sells add-ons, including a Marketing Suite at $99 a month.
+Add-ons cost more. The Marketing Suite, which covers social posts and Google reviews, is $99 a month or $948 a year.
 
-## CompanyCam pricing vs Lidr pricing
+## What does CompanyCam cost per year?
 
-| Billed monthly | Lidr Pro | CompanyCam |
-|---|---|---|
-| 1 user, per month | $7.99 | $79 (Core) |
-| 1 user, per year | $95.88 | $948 (Core) |
-| 3 users, per month | $23.97 | $149 (Crew) |
-| 3 users, per year | $287.64 | $1,788 (Crew) |
-| Free trial | ✅ | ✅ |
-| Price difference, 1 user | | About 10x Lidr Pro |
+Paying month to month, one person on Core pays $948 over a year. Three people on Crew pay $1,788, and ten pay $4,644.
 
-For one user, CompanyCam Core costs about 10x the price of Lidr Pro: $948 a year against $95.88. For three users, CompanyCam Crew costs about 6x the price: $1,788 a year against $287.64. Both companies offer a discount for annual billing.
+Paying annually brings those down to $756, $1,428 and $3,864.
+
+Lidr Pro, paid monthly, comes to $95.88 a year for one person, $287.64 for three and $958.80 for ten. Lidr also takes up to 20% off for annual billing.
 
 ## Is CompanyCam free?
 
-No. CompanyCam doesn't list a free plan. It has a 14-day free trial, and you don't need a credit card to start it. After the trial you pick a paid plan.
+No. CompanyCam has a 14-day free trial with no credit card needed. After that, you pick a paid plan.
 
-Lidr has a Free plan with no time limit. It includes up to two projects, photo and video capture stamped with the date, time and GPS, and photo markup and tags. Photos on the Free plan are stored on your phone and carry a Lidr watermark.
+Lidr has a Free plan with no time limit. It covers up to two projects, with date, time and GPS on your photos, plus markup and tags. Photos on the Free plan are stored only on your phone and carry a Lidr watermark. Cloud storage and PDF reports start on Essential, at $5.99 a month.
 
-## CompanyCam vs Lidr: core features
+## What do you get for the money?
 
-This table compares Lidr Pro with CompanyCam Core, the plans for one user.
+This compares the plans one person would buy: Lidr Pro and CompanyCam Core.
 
-| Feature | Lidr Pro | CompanyCam Core |
+| Feature | Lidr Pro ($7.99) | CompanyCam Core ($79) |
 |---|---|---|
-| Date and time stamped photos | ✅ | ✅ |
-| GPS location on photos | ✅ | ✅ |
-| Video | ✅ | Limited to 5 minutes |
-| Draw and mark up photos | ✅ | ✅ |
+| Date, time and GPS on photos | ✅ | ✅ |
+| Draw on and mark up photos | ✅ | ✅ |
 | Photo tags | ✅ | ✅ |
-| Project timeline | ✅ | ✅ |
 | Works offline | ✅ | ✅ |
-| PDF reports | ✅ | ✅ |
 | Unlimited cloud storage | ✅ | ✅ |
-| Web app for the office | ✅ | ✅ |
-| Free viewers for clients | ✅ | Crew plan and up |
-| Automatic OneDrive sync | ✅ | ❌ |
-| AI project assistant | ✅ | 10 AI credits |
+| Photo reports | ✅ | ✅ |
+| Guest access for clients | ✅ Free Viewers | Crew plan and up |
+| AI | ✅ Project assistant | 10 credits a month |
+| Invoices and price book | Not listed | ✅ |
+| Card payments on site | Not listed | ✅ US only |
+| Integrations | OneDrive and shared folders | 60+ |
 
-Full details are on the [Lidr features page](https://lidr.io/features/?utm_source=blog&utm_medium=organic&utm_campaign=companycam-alternative) and the [CompanyCam features page](https://companycam.com/features). CompanyCam's plan-by-plan list is under "Compare plans" on its [pricing page](https://companycam.com/pricing).
+See the full lists on the [Lidr features page](https://lidr.io/features/) and in [CompanyCam's plan guide](https://help.companycam.com/en/articles/14477655-companycam-plans-explained).
 
-## Why does CompanyCam cost more?
+## When is CompanyCam worth the extra?
 
-CompanyCam's plans bundle in tools beyond photo documentation:
+Pick CompanyCam if you want one app to handle more than photos. Every plan includes invoices, a price book and a monthly allowance of proposals. US companies can also take payments. Crew adds checklists, task assignment and time tracking. It also connects to far more software than Lidr does, including Jobber, JobNimbus and QuickBooks Online.
 
-- Invoices, a price book and proposals, for companies in the US and Canada
-- On-site payment processing, for US companies
-- 50+ other app integrations
-- Daily logs, before-and-after photos and a portfolio website
-- An add-on Marketing Suite for social posts and Google reviews
+Pick Lidr if you mainly need dated, located photos sorted by job, with PDF reports you can send from your phone. Lidr is a newer app with few public reviews so far, so use the free trial to test it on a real job first.
 
-If you need those tools, they're part of what you pay for. If you mainly need stamped photos and reports, Lidr covers that for $7.99 a month.
+## Other CompanyCam alternatives
 
-## CompanyCam competitors
+These apps also focus on site photos:
 
-Apps people compare with CompanyCam fall into two groups.
+- **Timemark** adds the time and place to photos. See our [Timemark and Lidr comparison](https://lidr.io/blog/timemark-alternative/).
+- **Solocator** adds GPS position and direction to photos. See our [Solocator guide](https://lidr.io/blog/solocator-app/).
+- **SiteCam** is compared with Lidr, CompanyCam and Timemark in our [construction photo app guide](https://lidr.io/blog/construction-photo-app/).
 
-Photo apps do the same core job, which is stamped photos filed by project:
+These cover more of the job, with photos as one part:
 
-- Lidr
-- SiteCam
-- Timemark
+- **Raken** is built around daily reports.
+- **Fieldwire** is built around plans and tasks.
+- **Jobber** is built around scheduling, quoting and invoicing. It also connects to CompanyCam, so some companies use both.
 
-Wider construction and field service software includes photos as one part of a bigger system:
+## How to switch from CompanyCam to Lidr
 
-- Raken, built around daily reports
-- Fieldwire, built around plans and tasks
-- Jobber, built around scheduling, quoting and invoicing
+1. Download your photos from CompanyCam before your account closes.
+2. Install Lidr on iPhone or Android and set up your current jobs as projects.
+3. Take a test photo and check the date, time and location.
+4. Invite your team, and add clients as free Viewers.
+5. Send yourself a test PDF report.
 
-Our [construction photo app guide](https://lidr.io/blog/construction-photo-app/) compares Lidr, CompanyCam, SiteCam and Timemark feature by feature.
+If you take photos for punch lists, our [guide to snagging (punch list) photos](https://lidr.io/blog/snagging-photos-how-to-take-shots-contractors-can-act-on/) shows how to make each defect clear.
 
-## Switching from CompanyCam to Lidr
+## Common questions
 
-- Download the photos you want to keep from CompanyCam
-- Install Lidr and set up your current jobs as projects
-- Take a test photo and check the date, time and GPS stamp
-- Invite your team, and add clients as free viewers
-- Send a test PDF report
+### What is the lowest price for CompanyCam?
 
-For tips on taking photos a contractor can act on, see our [guide to snagging (punch list) photos](https://lidr.io/blog/snagging-photos-how-to-take-shots-contractors-can-act-on/).
+$63 a month for one person on Core, billed annually as $756. Paid monthly, it's $79.
 
-## FAQ
+### How much is an extra CompanyCam user?
 
-### How much does Lidr cost per month?
+$34 a month, or $29 a month on annual billing. Core can't go past two people.
 
-Lidr Pro is $7.99 a month and Lidr Essential is $5.99 a month, per person. There's also a Free plan.
+### What happens to my photos if I cancel?
 
-### Why do contractors need a jobsite photo app?
+CompanyCam says you can download all your photos before your account closes. With Lidr, your data stays available for 30 days after you cancel.
 
-Photos are the record of work that gets covered up: pipes in walls, rebar under concrete, wiring behind drywall. A jobsite photo app keeps those photos stamped, sorted by job and backed up, so you can find the right one months later when a client, inspector or general contractor asks.
+## Try Lidr on your next job
 
-### What are the benefits of a construction photo app?
+[See Lidr plans and start a free trial](https://lidr.io/pricing/)
 
-You can prove when and where work was done, settle disputes over change orders and payment, send clients progress updates without extra calls, and turn photos into a report on site instead of writing it up at night. Photos stay out of your personal camera roll, and nothing is lost when someone leaves the company.
-
-### Why do jobsite photos need a date, time and GPS stamp?
-
-A photo on its own doesn't show when or where it was taken. A stamp printed on the photo shows the date, time and location at a glance, which makes it far more useful as a record of the work.
-
-### Can't I just use my phone's camera?
-
-You can, but the photos end up mixed with personal pictures, spread across your team's phones, and hard to find later. A construction photo app saves each photo straight to the right project and makes it easy to share with the people who need it.
-
-### Does CompanyCam work offline?
-
-Yes. CompanyCam's pricing page says you can capture photos without service and they sync when you're back online. Lidr also works offline, and captures GPS coordinates without signal.
-
-### Is Lidr available on iPhone and Android?
-
-Yes. Lidr is on the App Store and Google Play, with a web app for the office.
-
-## Try Lidr free
-
-[See Lidr plans and start a free trial](https://lidr.io/pricing/?utm_source=blog&utm_medium=organic&utm_campaign=companycam-alternative)
-
-Sources: [CompanyCam pricing](https://companycam.com/pricing), [CompanyCam plans explained](https://help.companycam.com/en/articles/14477655-companycam-plans-explained), [CompanyCam features](https://companycam.com/features), [CompanyCam integrations](https://companycam.com/integrations), [Lidr on the App Store](https://apps.apple.com/us/app/lidr-photo-management/id6759912615) and [Lidr pricing](https://lidr.io/pricing/?utm_source=blog&utm_medium=organic&utm_campaign=companycam-alternative), checked December 18, 2026. Prices can change. CompanyCam is a trademark of its owner. Lidr isn't affiliated with CompanyCam.
+Sources: [CompanyCam pricing](https://companycam.com/pricing), [CompanyCam plans explained](https://help.companycam.com/en/articles/14477655-companycam-plans-explained), [CompanyCam integrations](https://companycam.com/integrations), [Lidr on the App Store](https://apps.apple.com/us/app/lidr-construction-photos/id6759912615) and [Lidr pricing](https://lidr.io/pricing/), checked December 29, 2026. Prices can change. CompanyCam is a trademark of its owner. Lidr isn't affiliated with CompanyCam.
