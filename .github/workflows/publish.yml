@@ -2,7 +2,7 @@ name: Publish to lidr.io
 on:
   push:
     branches: [main]
-    paths: ["posts/**", "images/**", "tags.yml"]
+    paths: ["posts/**", "images/**", "tags.yml", "authors.yml", "seo/**"]
   workflow_dispatch:
 permissions:
   contents: read
