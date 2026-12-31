@@ -1,14 +1,13 @@
 ---
 title: "Snagging Photos: How to Take Shots Contractors Can Act On"
-description: How to take snagging photos at handover that show the contractor
-  exactly where each defect is, what’s wrong and what fixed looks like.
+description: How to take snagging photos at handover that show the contractor exactly where each defect is, what’s wrong and what fixed looks like.
 date: 2026-11-19
+updated: 2026-12-31
 tags:
   - site-photos
   - reporting
 cover: /images/blog/snagging-photos-how-to-take-shots-contractors-can-act-on/rebar-cage.jpg
-coverAlt: Close-up of steel reinforcement bars tied into a column cage on a
-  construction site
+coverAlt: Close-up of steel reinforcement bars tied into a column cage on a construction site
 draft: false
 ---
 Good snagging photos answer three questions without anyone needing to ring you: where is the defect, what exactly is wrong, and what does "fixed" look like? The simplest way to get there is to take three shots of every snag – a wide shot for location, a mid shot for the element, and a close-up for the defect – then number, mark up and describe it before you move on.
@@ -66,7 +65,7 @@ Get close enough that the defect is obvious at a glance. Lay a tape measure or p
 - Shine a torch flat along walls and ceilings. Raking light shows plaster and paint defects that disappear under flat light.
 - Turn the flash off on glossy surfaces like tiles, glass and gloss paint. Glare hides the defect. Change your angle instead.
 - Tap the screen on the defect so the camera focuses on it, not the background.
-- Check each close-up before you move on. A blurred close-up is the most common reason for a second visit.
+- Check each close-up before you move on. A blurred close-up can cost you a second visit.
 
 ## Label, mark up and describe every snag
 
@@ -109,9 +108,11 @@ When you go back to check, take a new close-up from the same spot with the same 
 
 Don't delete the original photos. They're your record of what was found and when.
 
+Some details can't wait for handover, because they get covered up. Our [Part L photo checklist](https://lidr.io/blog/part-l-photographic-evidence/) lists what to photograph on new homes in England at each build stage.
+
 ## How Lidr helps with snagging photos
 
-Lidr is built for this kind of walkthrough:
+Lidr is a site photo app built for this kind of walkthrough:
 
 - **Automatic date, time and GPS.** Every photo taken with the in-app camera is stamped, so you don't need to write it down.
 - **Organised by project and stage.** Photos are stored in the app, not your camera roll, so your snagging walk stays separate from progress photos and holiday snaps.
@@ -120,7 +121,7 @@ Lidr is built for this kind of walkthrough:
 - **Team access.** Invite the contractor to the project as a free Viewer so they see the same photos you do.
 - **Offline mode.** New builds often have no signal. Photos are captured with GPS offline and sync when you're back online.
 
-See the full list on the [Lidr features page](https://lidr.io/features/), or compare plans on the [pricing page](https://lidr.io/pricing/).
+See the full list on the [Lidr features page](https://lidr.io/features/). Still comparing apps? Our [construction photo app guide](https://lidr.io/blog/construction-photo-app/) sets four side by side.
 
 ## Snagging photos checklist
 
@@ -145,3 +146,7 @@ When the contractor has been back:
 - Matching close-up taken from the same spot
 - Each snag marked closed or left open with a reason
 - Original photos kept
+
+## Try it on your next handover
+
+You can take, mark up and tag snag photos on Lidr's Free plan, for up to two projects. Titles and descriptions, PDF reports and inviting a Viewer need a paid plan, and paid plans come with a 14-day free trial. [Compare the plans](https://lidr.io/pricing/).
