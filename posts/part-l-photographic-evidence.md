@@ -1,8 +1,8 @@
 ---
 title: "Part L Photographic Evidence: Checklist and Worked Example"
-description: "Part L photographic evidence made simple: a shot list by build stage, a worked example for one plot, and how to label photos for the BREL report."
+description: "Part L photographic evidence made simple: a shot list by build stage, a worked example to use as a template, and what changes in the 2026 edition."
 date: 2026-11-25
-updated: 2026-12-02
+updated: 2027-01-02
 tags:
   - site-photos
   - reporting
@@ -14,7 +14,7 @@ Part L photographic evidence is the set of photos that Approved Document L says 
 
 The list itself is easy to find. Getting the photos on the day each detail is open is harder. Once the slab is poured, the boards are up or the soffit is on, that detail has gone and so has your chance to photograph it.
 
-This guide turns the list into a shot list by build stage, with a worked example for one plot you can copy.
+This guide turns the list into a shot list by build stage. If you need a template, the worked example further down doubles as one: copy the table and swap in your own plot numbers.
 
 ## Part L photo requirements in brief
 
@@ -24,12 +24,35 @@ Approved Document L (2021 edition, Appendix B) sets out the photos like this:
 - One photo per detail, plus a close-up if the wide shot doesn't show enough.
 - Digital and sharp enough for someone to audit the detail.
 - Geolocation on, to confirm the location, date and time.
-- Labelled with the plot number and detail reference, so plot 1's eaves becomes P1/3b.
+- Plot number and detail reference in the image file name, so plot 1's eaves becomes P1/3b.
 - Anyone can take them. They're made available to the energy assessor and the building control body, and the BREL report and photos also go to the building owner.
+
+## Which edition covers your plots: 2021 or 2026?
+
+A new [Approved Document L (2026)](https://www.gov.uk/government/publications/approved-document-l-2026) for England takes effect on 24 March 2027, or on 24 September 2027 for higher-risk buildings.
+
+For buildings that aren't higher-risk, the [government's circular letter](https://www.gov.uk/government/publications/the-future-homes-and-buildings-standards-building-circular-012026/the-future-homes-and-buildings-standards-building-circular-012026-letter) says the changes won't apply where both of these are true:
+
+- A building notice, an initial notice or an application for building control approval with full plans was given for that building before 24 March 2027.
+- Work on that building starts before 24 March 2028.
+
+Higher-risk buildings have their own rules. If you aren't sure which edition covers a plot, ask building control before you start taking photos.
+
+The photo list is nearly the same in both editions. Groups 1 to 5 use the same references. Group 6, building services, has changed, and one reference now means something different:
+
+| Reference | 2021 edition | 2026 edition |
+|---|---|---|
+| 6a | Plant or equipment label | Plant or equipment label |
+| 6b | Primary pipework insulation | Primary pipework insulation |
+| 6c | Ventilation ductwork insulation | Heat pump pipework insulation, up to where it enters the home |
+| 6d | Not used | Hot water cylinder space, with at least 1 metre of insulated pipe towards the outlets |
+| 6e | Not used | Ventilation ductwork insulation |
+
+So a photo labelled P7/6c shows ductwork under one edition and heat pump pipework under the other. If your site has plots under both, put the edition at the top of each plot's list.
 
 ## Part L photographic evidence checklist by build stage
 
-Approved Document L groups the list by part of the house. On site, you work by stage, so here's the same list sorted by build stage. The stage order is our suggestion, so match it to your own programme.
+Approved Document L groups the list by part of the house. On site, you work by stage, so here's the same list sorted by build stage, using the 2021 references. The stage order is our suggestion, so match it to your own programme.
 
 ### Groundworks and ground floor
 
@@ -65,15 +88,19 @@ Photograph once the plant is fitted and lagged, before boxing in.
 - 6b Insulation on the primary pipework
 - 6c Insulation on mechanical ventilation ductwork outside the thermal envelope (the insulated part of the house)
 
+For plots under the 2026 edition, use the group 6 references in the table above.
+
 ### Airtightness
 
 - 5 Airtightness details for any of the above, where the insulation photos don't already show them
 
 Walls and roofs need photos for each main type. For openings, Approved Document L says one image per wall or roof type is enough.
 
-## Worked example: one plot, start to finish
+## Part L photographic evidence example and template
 
-Here's what the evidence could look like for a made-up plot 7, a semi with one wall type, one roof type and no mechanical ventilation, so no 6c. It's an illustration, not a real job.
+Here's what the evidence could look like for a made-up plot 7 under the 2021 edition, a semi with one wall type, one roof type and no mechanical ventilation, so no 6c. It's an illustration, not a real job.
+
+To use it as a template, copy the table into your site file, change P7 to your plot number and rewrite the last column for your house type. Your energy assessor may want a set format, so ask before the first plot starts.
 
 | Stage | Label | What the photo shows |
 |---|---|---|
@@ -103,31 +130,19 @@ Three habits stop that:
 
 ## Using Lidr for Part L photos
 
-[Lidr](https://lidr.io/features/?utm_source=blog&utm_medium=organic&utm_campaign=part-l-photographic-evidence) is a site photo app for phones. Every photo taken in its camera gets the date, time and GPS coordinates, which covers the geolocation part. Photos save into the project in the app, not your camera roll, so give each plot or site its own project.
+[Lidr](https://lidr.io/features/) is a site photo app for phones. Every photo taken in its camera gets the date, time and GPS coordinates, even with no signal, which covers the geolocation part. Photos save into the project in the app, not your camera roll, so give each plot or site its own project.
 
-You can add a title to each photo, so P7/4a goes on as you take the shot. Lidr works with no signal and still records the GPS coordinates, then syncs once you're back online.
-
-When the plot is done, add your notes and send the photos as a PDF report or a share link to the assessor.
+On a paid plan, you can add a title to each photo, so P7/4a goes on as you take the shot. When the plot is done, add your notes and send the photos to the assessor as a PDF report or a share link. Approved Document L asks for the label in the image file name, so ask your assessor whether a title in the report is enough.
 
 ![Example Lidr PDF report for a Part L plot, showing photos stamped with date, time and GPS coordinates](/images/blog/part-l-photographic-evidence/example-part-l-photo-report.jpg)
 
 *Example Lidr report for a made-up plot. The photos are illustrations, not from a real job.*
-
-## Is Part L changing?
-
-Yes. The government published a new [Approved Document L (2026)](https://www.gov.uk/government/publications/approved-document-l-2026) for England in March 2026. The document says it takes effect on 24 March 2027 for most building work, and on 24 September 2027 for work on higher-risk buildings. Gov.uk says earlier versions continue to apply to buildings subject to the previous standards, so check with building control which edition covers each plot.
-
-The 2026 edition keeps a photographic evidence section in Appendix B, with the same detail numbering and the same P1/3b labelling. It adds more building services items to group 6. If your plots fall under the 2026 edition, work from that version's list, not the one above.
 
 ## FAQs
 
 ### What photos do I need for Part L?
 
 Photos of six groups of details: ground floor, walls, roof, openings, airtightness and building services. The checklist above lists each one with its reference.
-
-### Is there a Part L photographic evidence template?
-
-Copy the checklist and worked example above into your site file. Your energy assessor may want a set format, so ask before the first plot starts.
 
 ### Can I use the same photos for identical houses?
 
@@ -139,7 +154,7 @@ Approved Document L says geolocation should be enabled to confirm the location, 
 
 ### What's the best app for Part L photographic evidence?
 
-Any app that records location, date and time on each photo and lets you label and send photos by plot will do the job. Lidr does all three on your phone. [See plans](https://lidr.io/pricing/?utm_source=blog&utm_medium=organic&utm_campaign=part-l-photographic-evidence).
+Any app that records location, date and time on each photo and lets you label and send photos by plot will do the job. Lidr does this on its paid plans. [See plans](https://lidr.io/pricing/).
 
 ### Does this apply in Wales?
 
@@ -149,10 +164,10 @@ No. This guide covers England. Wales has its own building regulations guidance, 
 
 You get one chance at each detail before it's covered. Set up the plot, put the photos on the programme and label each shot as you take it.
 
-Try Lidr free on your next plot. [Start your free trial](https://lidr.io/pricing/?utm_source=blog&utm_medium=organic&utm_campaign=part-l-photographic-evidence).
+Lidr's paid plans come with a 14-day free trial. [Compare the plans](https://lidr.io/pricing/).
 
 Photographing defects at handover too? Read [how to take snagging photos contractors can act on](https://lidr.io/blog/snagging-photos-how-to-take-shots-contractors-can-act-on/).
 
 ## Before you rely on this guide
 
-This guide is a plain-English summary to help you plan photos on site. It isn't legal advice and it doesn't replace the official guidance. Always read Appendix B of [Approved Document L, Volume 1](https://www.gov.uk/government/publications/conservation-of-fuel-and-power-approved-document-l) on gov.uk, check which edition applies to your plots, and ask your energy assessor and building control body what they need. Building control decides what it accepts. The checklist above follows paragraphs B6 to B8 of the 2021 edition, checked on 25 November 2026.
+This guide is a plain-English summary to help you plan photos on site. It isn't legal advice and it doesn't replace the official guidance. Always read Appendix B of Approved Document L, Volume 1, in the [2021 edition](https://www.gov.uk/government/publications/conservation-of-fuel-and-power-approved-document-l) or the [2026 edition](https://www.gov.uk/government/publications/approved-document-l-2026), and ask your energy assessor and building control body what they need. Building control decides what it accepts. The checklist follows paragraphs B6 to B8 of the 2021 edition, and the comparison uses the 2026 edition as corrected in September 2026. Both were checked on 1 January 2027.
